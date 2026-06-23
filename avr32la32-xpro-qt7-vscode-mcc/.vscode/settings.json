@@ -1,0 +1,11 @@
+{
+    "mplab.clangd.compileCommandsDir": "${workspaceFolder}\\_build\\avr32la32-xpro-qt7-vscode-mcc\\default",
+    "mplab.clangd.path": "c:\\Program Files\\Microchip\\xc8\\v3.10\\bin\\xc8-clangd.exe",
+    "memory-inspector.debugTypes": [
+        "arm-debugger",
+        "embedded-debug",
+        "gdb",
+        "mplab-core-da"
+    ],
+    "cmake.sourceDirectory": "D:/Melody/Melody Device Support/4.5.0/AVRLA vscode projects/avr32la32-xpro-qt7-vscode-mcc/cmake/avr32la32-xpro-qt7-vscode-mcc/default"
+}

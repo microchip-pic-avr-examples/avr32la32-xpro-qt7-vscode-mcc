@@ -1,0 +1,63 @@
+{
+    "metaDataVersion": "1.0.0",
+    "category": "com.microchip.ide.project",
+    "content": {
+        "metaDataVersion": "1.3.0",
+        "name": "com.microchip.mcu.vscode.project.avr32la32-xpro-qt7-vscode-mcc",
+        "version": "1.0.0",
+        "displayName": "Self-Capacitance-Touch-using-AVR32LA32-Microcontroller-with-QT7-XPRO",
+        "projectName": "avr32la32-xpro-qt7-vscode-mcc",
+        "shortDescription": "This code example demonstrates how to use QT7 Xplained Pro with AVR32LA32 microcontroller.",
+        "ide": [
+            {
+                "name": "MPLAB-VSCODE",
+                "semverRange": ">=1.2.5"
+            }
+        ],
+        "compiler": [
+            {
+                "name": "XC8",
+                "semverRange": "^3.10.0"
+            }
+        ],
+        "dfp": {
+            "name": "AVR-Lx_DFP",
+            "semverRange": "^1.3.46"
+        },
+        "configurator": {
+            "name": "MCC",
+            "semverRange": ">=1.0.4"
+        },
+        "device": [
+            {
+                "metaDataVersion": "1.0.0",
+                "category": "com.microchip.portal.contentRef",
+                "content": {
+                    "metaDataVersion": "1.0.0",
+                    "category": "com.microchip.device",
+                    "name": "AVR32LA32",
+                    "versionRange": "*"
+                }
+            }
+        ],
+        "author": "Jashwanth Kumar B",
+        "peripherals": ["ADC", "PTC", "RTC"],
+        "keywords": [
+            "Melody",
+            "Touch",
+            "1D Touch",
+            "Self Capacitance"
+        ],
+        "additionalData": {
+            "longDescription": {
+                "metaDataVersion": "1.0.0",
+                "category": "com.microchip.portal.fileRef",
+                "content": {
+                    "metaDataVersion": "1.0.0",
+                    "fileName": "./README.md",
+                    "mimeType": "text/markdown"
+                }
+            }
+        }
+    }
+}
